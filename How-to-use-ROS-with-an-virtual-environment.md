@@ -6,7 +6,28 @@ conda create --name ros_env python=2.7
 `  
 `
 conda install -c conda-forge opencv=4.2.0=py27_0
-`
+`  
+
+Install some other packages
+```
+sudo apt-get install ros-melodic-camera-info-manager-py
+
+```
+  
+```
+sudo apt-get install ros-melodic-codec-image-transport
+```
+```
+pip install pyyaml
+```
+```
+pip install rospkg
+```
+```
+pip install empty
+```
+
+  
 Add your paths to your bash.rc file  
 
 ```
