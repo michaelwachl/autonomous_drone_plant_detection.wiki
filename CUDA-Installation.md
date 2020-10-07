@@ -49,3 +49,18 @@ libcudnn:
 /sbin/ldconfig -N -v $(sed ‘s/:/ /’ <<< $LD_LIBRARY_PATH) 2>/dev/null | grep libcudnn`
 ```
   
+# Install Pytorch
+1. Verify CUDA version
+`cat /usr/local/cuda/version.txt`
+
+2. Install Pytorch with cuda toolkit
+```
+conda install pytorch torchvision cudatoolkit=10.1 -c pytorch
+```
+
+3. Check if pytorch is installed:
+`python`  
+```
+import torch
+torch.cuda.is_available()
+```
