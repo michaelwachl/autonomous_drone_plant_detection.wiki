@@ -1,5 +1,16 @@
 # CUDA installation on Ubuntu 18.04
 
+Run the installation script:
+
+```
+sudo chmod +x install-cuda-10-bionic.sh
+
+./install-cuda-10-bionic.sh
+```
+  
+
+Alternative:
+
 1. Start terminal and remove any NVIDIA traces you may have on your machine.
 ```
 sudo rm /etc/apt/sources.list.d/cuda*
