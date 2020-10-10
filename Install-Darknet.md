@@ -1,3 +1,5 @@
+The code should be compatible with OpenCV 3.2
+
 # Install YOLOv4 
 ##In ROS:
 ```
