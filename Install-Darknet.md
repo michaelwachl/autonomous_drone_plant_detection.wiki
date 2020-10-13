@@ -10,3 +10,8 @@ git clone --recursive https://github.com/tom13133/darknet_ros.git
 
 Edit CUDA_NVCC_FLAGS to your GPU. E.g.
 `-gencode arch=compute_75,code=sm_75`
+
+
+
+# Sort Algo
+conda install numba
