@@ -8,6 +8,12 @@ sudo chmod +x install-cuda-10-bionic.sh
 ./install-cuda-10-bionic.sh
 ```
   
+Restart PC and check drivers
+```
+nvidia-smi
+```
+
+
 
 Alternative:
 
