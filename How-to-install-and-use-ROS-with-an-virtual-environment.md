@@ -24,7 +24,9 @@ pip install rospkg
 ```
 pip install empy
 ```
-
+```
+pip install pynput
+```
 
 # Create virtual environment manually:
 
