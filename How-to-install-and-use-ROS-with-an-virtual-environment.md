@@ -27,6 +27,20 @@ pip install empy
 ```
 pip install pynput
 ```
+```
+pip install numpy
+```
+For sort_track package:
+```
+conda install numba
+```
+```
+conda install -c conda-forge matplotlib
+```
+```
+conda install scikit-image
+```
+
 
 # Create virtual environment manually:
 
@@ -57,7 +71,6 @@ pip install rospkg
 pip install empy
 ```
 
-  
 Add your paths to your bash.rc file  
 
 ```
