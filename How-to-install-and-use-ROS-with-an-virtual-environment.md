@@ -1,4 +1,32 @@
-# Create virtual env:
+# Install ROS and Miniconda
+
+Add script to execute
+```
+sudo chmod +x ros_and_conda_install.sh
+```
+  
+Run the installation script
+```
+sudo ./ros_and_conda_install.sh
+```
+
+Activate environment
+```
+conda activate ros_env
+```
+Install some packages that may be necessary 
+```
+pip install pyyaml
+```
+```
+pip install rospkg
+```
+```
+pip install empy
+```
+
+
+# Create virtual environment manually:
 
 **Create virtual environmet**:  
 `
