@@ -31,6 +31,11 @@ pip install pynput
 pip install numpy
 ```
 For sort_track package:
+
+```
+pip install filterpy
+
+```
 ```
 conda install numba
 ```
@@ -39,6 +44,9 @@ conda install -c conda-forge matplotlib
 ```
 ```
 conda install scikit-image
+```
+```
+conda install -c anaconda scikit-learn
 ```
 
 
