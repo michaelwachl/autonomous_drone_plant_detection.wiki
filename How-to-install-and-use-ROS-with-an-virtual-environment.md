@@ -48,6 +48,9 @@ conda install scikit-image
 ```
 conda install -c anaconda scikit-learn
 ```
+```
+conda install -c conda-forge opencv=3.4.2
+```
 
 
 # Create virtual environment manually:
