@@ -1,7 +1,5 @@
 # Welcome to the autonomous_drone_plant_detection wiki!
 
-# Welcome to the autonomous_drone_plant_detection wiki!
-
 On these pages you can find instructions to: 
 - [Post installation of usefull programms]()
 - [CUDA installation on Ubuntu 18.04](https://github.com/michaelwachl/autonomous_drone_plant_detection/wiki/CUDA-Installation)
