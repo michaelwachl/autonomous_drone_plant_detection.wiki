@@ -17,5 +17,5 @@ python3 createlist.py
 
 4) Train network with
 ```
- ./darknet detector train data/obj.data cfg/yolov4-tiny-custom_tomato.cfg yolov4-tiny.conv.29
+ ./darknet detector train data/obj.data cfg/yolov4-tiny-custom_tomato.cfg yolov4-tiny.conv.29 -map
 ```
