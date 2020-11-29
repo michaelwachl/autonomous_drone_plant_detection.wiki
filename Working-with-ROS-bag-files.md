@@ -33,4 +33,8 @@ E.g. without joint_states and without tf_static
 rosbag filter 2020-11-06-one-plant-1.bag 2020-11-06-one-plant-1-no-static.bag "topic != '/tf_static' and topic != '/joint_states'"
 ```
 
-
+# Republish uncompressed image topic
+E.g.
+```
+rosrun image_view extract_images _sec_per_frame:=1.0 image:=/tello/camera/image_raw
+```
